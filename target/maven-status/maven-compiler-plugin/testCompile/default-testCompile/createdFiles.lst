@@ -1,0 +1,8 @@
+appium\basicpackage\DragandDrop_page.class
+generalstore\scripts\Cart_Page_infor.class
+com\generalstore\page\General_inform_page.class
+generalstore\scripts\Form_inform_page.class
+generalstore\scripts\Product_inform_page.class
+appium\basicpackage\Basictestpackage.class
+appium\basicpackage\Browsertest.class
+appium\basicpackage\AppiumServerStart.class

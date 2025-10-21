@@ -1,0 +1,15 @@
+[
+
+{
+   "name":"Anand",
+   "gender": "male",
+   "country": "India"    
+},
+
+{
+    "name":"Ganesh",
+    "gender": "male",
+    "country": "Argentina"
+   
+}
+]
